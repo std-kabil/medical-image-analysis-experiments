@@ -1,0 +1,20 @@
+name: cmdac-medimg
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pip:
+      - pandas
+      - matplotlib
+      - pydicom
+      - SimpleITK
+      - nibabel
+      - scikit-image
+      - scikit-learn
+      - pyradiomics==3.0.1
+      - seaborn
+      - tqdm
+      - openpyxl
